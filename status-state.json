@@ -1,10 +1,10 @@
 {
-  "lastPoll": "2026-12-16T22:23:44.650Z",
-  "overall": 100,
+  "lastPoll": "2026-12-17T02:38:23.844Z",
+  "overall": 400,
   "components": {
-    "Website": 100,
-    "API": 100,
-    "Git Operations": 100,
+    "Website": 400,
+    "API": 400,
+    "Git Operations": 400,
     "Package Registry": 100,
     "Container Registry": 100,
     "GitLab Pages": 100,
